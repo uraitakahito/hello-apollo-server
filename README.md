@@ -57,6 +57,8 @@ npm run start
 
 Open http://localhost:4000/ on the host to access the GraphQL endpoint.
 
+See the Apollo Server [Getting Started guide](https://www.apollographql.com/docs/apollo-server/getting-started) for how to run queries against this endpoint using Apollo Sandbox.
+
 ## Production
 
 Build and run instructions are described at the beginning of the [Dockerfile.prod](Dockerfile.prod).
