@@ -20,7 +20,7 @@
   },
   "homepage": "https://github.com/uraitakahito/hello-apollo-server#readme",
   "dependencies": {
-    "@apollo/server": "^5.5.0",
+    "@apollo/server": "^5.5.1",
     "graphql": "^16.13.2"
   },
   "devDependencies": {
